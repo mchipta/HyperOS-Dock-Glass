@@ -8,6 +8,12 @@ A glass layer behind the dock icons, sized by the launcher’s existing dock set
 
 **[Download APK](https://github.com/mchipta/HyperOS-Dock-Glass/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
+## Preview
+
+<p align="center"><img src="preview.svg" width="700" alt="DOCK GLASS illustrative preview, not a device screenshot"></p>
+
+*Illustration of the feature, not a screenshot from a device.*
+
 ## Install & activate
 
 1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Dock-Glass/releases/latest) as an Android app.
@@ -38,3 +44,7 @@ A glass layer behind the dock icons, sized by the launcher’s existing dock set
 </details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## More modules
+
+[App Library](https://github.com/mchipta/HyperOS-App-Library) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · [Recents](https://github.com/mchipta/HyperOS-Recents) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
