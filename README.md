@@ -1,6 +1,10 @@
+# HyperOS Dock Glass — glass background for the Home dock
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Dock Glass cover"></p>
 
-# HyperOS Dock Glass — glass background for the Home dock
+## English
 
 A glass layer behind the dock icons, sized by the launcher’s existing dock settings.
 
@@ -26,8 +30,9 @@ A glass layer behind the dock icons, sized by the launcher’s existing dock set
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Стеклянный слой за значками дока. Размеры задаёт лаунчер.
 
@@ -40,8 +45,6 @@ A glass layer behind the dock icons, sized by the launcher’s existing dock set
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Другие сборки не подтверждены.
 
 **Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
