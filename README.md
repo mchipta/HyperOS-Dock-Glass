@@ -1,39 +1,40 @@
-![HyperOS-Dock-Glass · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS Dock Glass cover"></p>
 
-# HyperOS-Dock-Glass
+# HyperOS Dock Glass — glass background for the Home dock
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-Dock-Glass/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+A glass layer behind the dock icons, sized by the launcher’s existing dock settings.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Dock-Glass?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Dock-Glass/stargazers)
 
-> Стеклянный док, который учитывает настройки лаунчера.
+**[Download APK](https://github.com/mchipta/HyperOS-Dock-Glass/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Стекло лежит отдельным слоем за значками. Включение по-прежнему зависит от переключателя фона дока в лаунчере.
+## Install & activate
 
-**Установка**
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Dock-Glass/releases/latest) as an Android app.
+2. In **LSPosed → Modules**, enable **HyperOS Dock Glass** and select only `com.miui.home`.
+3. Restart the launcher. In Home screen settings, enable **Dock background**. If it is disabled, the effect stays off.
 
-Установи APK, включи его в LSPosed и выбери только `com.miui.home`. Перезапусти лаунчер и включи «Фон докбара» в его настройках. Если размеры дока уже настроены, менять их не нужно.
+## Compatibility & rollback
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Совместимость с другими лаунчерами не подтверждена.
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Other builds are not confirmed.
 
-Откат: Отключи этот модуль в LSPosed и перезапусти нужный процесс или телефон.
+**Rollback:** Disable this module in LSPosed and reboot.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
----
+Стеклянный слой за значками дока. Размеры задаёт лаунчер.
 
-## English
+**Установка и активация**
 
-> A glass dock that follows the launcher’s own dock settings.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Dock-Glass/releases/latest) как обычное приложение.
+2. В **LSPosed → Модули** включи **HyperOS Dock Glass** и отметь только `com.miui.home`.
+3. Перезапусти лаунчер. В настройках рабочего стола включи **Фон докбара**. При выключенном фоне эффекта нет.
 
-The dock effect has its own layer behind the icons. The launcher’s dock-background toggle remains in charge.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Другие сборки не подтверждены.
 
-**Installation**
+**Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
 
-Install the APK, enable it in LSPosed, and select only `com.miui.home`. Restart the launcher and enable Dock background in its settings. Keep the existing spacing if your dock is already tuned.
+</details>
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Other launcher builds are not confirmed.
-
-Rollback: Disable this module in LSPosed and restart the affected process or reboot.
-
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
